@@ -98,7 +98,7 @@ nav a:hover {
 
 /* hero alanı bitti */
 
-@media (max-width : 700px){
+@media (max-width : 480px){
   html{
     font-size: 16px ;
   }
