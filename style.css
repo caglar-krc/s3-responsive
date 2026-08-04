@@ -13,7 +13,7 @@
   - `hero` yükseklik: ekran yüksekliğinin 70% 'i
   - `hero` iç boşluk: 10px
 
-  Ayrıca, `h1` ve `nav` elemanlaının yazı büyüklükleri de sayfanın genel yazı büyüklüğüne endekslenerek düzeltilmeli.
+  Ayrıca, `h1` ve `nav` elemanlarının yazı büyüklükleri de sayfanın genel yazı büyüklüğüne endekslenerek düzeltilmeli.
   - Başlığın yazı büyüklüğü dokümanın yazı büyüklüğünün 2 katı olmalı. 
   - Navigasyonun yazı büyüklüğü dokümanın yazı büyüklüğünün 0.75 katı olmalı. 
 */
@@ -59,7 +59,7 @@ nav {
   display: flex;
   gap: 15px;
   font-weight: 500;
-  font-size: 20px;
+  font-size: 0.75rem;
 }
 
 nav a {
@@ -87,7 +87,7 @@ nav a:hover {
 
 .hero h1 {
   margin: 0;
-  font-size: 40px;
+  font-size: 2rem;
   color: #70d000;
 }
 
@@ -97,3 +97,44 @@ nav a:hover {
 }
 
 /* hero alanı bitti */
+
+@media (max-width : 700px){
+  html{
+    font-size: 16px ;
+  }
+
+  .wrapper-centered{
+    width: 100%;
+  }
+
+  header{
+    gap: 15px;
+    padding: 20px 10px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+  }
+
+  header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav a{
+    text-align: center;
+    flex: 1;
+  }
+
+  .hero{
+    margin-top: 0;
+    height: 70vh;
+    padding: 10px;
+    border-radius: 0;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+}
