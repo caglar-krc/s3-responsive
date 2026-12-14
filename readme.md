@@ -1,3 +1,10 @@
+# PROJE HAKKINDA
+
+Bir eğitim platformunun tanıtım sayfasını oluşturdum. HTML ve CSS kullanarak navigasyon menüsü, başlık ve tanıtım alanlarının sayfa üzerindeki yerleşimini düzenledim. Responsive tasarım üzerine çalıştım.
+
+
+
+
 # Responsive Düzenlemeler
 
 Code2Work, yeni web sayfaları için yazdığın kodları beğendi. Bir de mobil cihazlarda görmek istediler.
