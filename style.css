@@ -1,22 +1,3 @@
-/*
-  YÖNERGELER
-  - Sayfa 480px ve daha küçük genişliğe sahip ekranlarda `responsive.jpg` dosyasındaki gibi görünmeli.
-  - Bu yüzden `Live Server` eklentisini kullan, yaptıklarını tasarımla kıyaslayarak ilerle.
-  - Bazı test direktiflerinin ipuçlarını `responsive.jpg` dosyasında bulacaksın.
-
-  Mobil tasarımı uygularken ihtiyaç duyacağınız bazı sayısal değerler:
-  - Tüm sayfa yazı büyüklüğü: 16px
-  - `header` gap değeri: 15px,
-  - `header` padding değerleri: üstten 20px, yanlardan 10px, alttan 15px
-  - Menü linkleri parentının 25% 'i,
-  - `hero` üst boşluk: 0, köşe yuvarlaklığı: 0
-  - `hero` yükseklik: ekran yüksekliğinin 70% 'i
-  - `hero` iç boşluk: 10px
-
-  Ayrıca, `h1` ve `nav` elemanlarının yazı büyüklükleri de sayfanın genel yazı büyüklüğüne endekslenerek düzeltilmeli.
-  - Başlığın yazı büyüklüğü dokümanın yazı büyüklüğünün 2 katı olmalı. 
-  - Navigasyonun yazı büyüklüğü dokümanın yazı büyüklüğünün 0.75 katı olmalı. 
-*/
 
 * {
   box-sizing: border-box;
